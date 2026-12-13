@@ -5,3 +5,6 @@ xgboost>=2.0
 shap>=0.45
 matplotlib>=3.9
 jupyter
+streamlit>=1.40
+plotly>=5.20
+pyarrow>=15

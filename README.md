@@ -39,3 +39,20 @@ pip install -r requirements.txt
 python gerar_base.py dados 42      # opcional: a base já está em dados/
 jupyter notebook malha_fiscal_iss.ipynb
 ```
+
+## Painel Streamlit
+
+O painel mostra a visão geral da base, os indicadores e regras de malha, o desempenho dos modelos,
+o ranking da malha com filtros e a explicação SHAP de cada contribuinte.
+
+```bash
+pip install -r requirements.txt
+python preparar_app.py     # refaz o pipeline do notebook e grava app_dados/ (cerca de 1 a 2 minutos)
+streamlit run app.py       # abre em http://localhost:8501
+```
+
+| Arquivo | Conteúdo |
+|---|---|
+| `preparar_app.py` | Mesmo pipeline do notebook; grava indicadores, scores, métricas, curvas e valores SHAP em `app_dados/` |
+| `app.py` | Painel em cinco páginas, com o tema padrão do Streamlit |
+| `.streamlit/config.toml` | Configuração do servidor (o painel usa o tema padrão) |
